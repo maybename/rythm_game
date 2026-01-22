@@ -1,0 +1,21 @@
+{
+    "images":{
+        "level_bkg":["img","background.png"]
+    },
+    "settings":{
+        "screen_size":[1920, 1080],
+        "FPS":100
+    },
+    "channels":[
+        {"pos": [720, 930], "width": 120, "color": [103, 0, 0], "key": "a"},
+        {"pos": [840, 930], "width": 120, "color": [103, 0, 0], "key": "s"},
+        {"pos": [960, 930], "width": 120, "color": [103, 0, 0], "key": "k"},
+        {"pos": [1080, 930], "width": 120, "color": [103, 0, 0], "key": "l"}
+    ],
+    "levels":[
+        {
+            "name": "1.",
+            "cfg_path":["levels", "1.json"]
+        }
+    ]
+}
